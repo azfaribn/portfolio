@@ -1,51 +1,39 @@
-# 🌿 Almi Yudianto (AzfarIbn) - Creative Portfolio
+# Almi Yudianto (AzfarIbn): Portfolio
 
-![Portfolio Preview](office-desk.jpg)
+![Semai Ilmu, the flagship project](img/og.jpg)
 
-**Welcome to my official portfolio website.** This repository hosts the source code for my personal branding site, showcasing my work as a Web Developer, Digital Creator, and Founder of **Graphica Pro**.
+Source code of my personal website, showing my work as a web developer, digital creator, and founder of **Graphica Pro**.
 
-🔗 **Live Demo:** [https://azfaribn.github.io/portfolio/](https://azfaribn.github.io/portfolio/)
+**Live site:** https://azfaribn.github.io/portfolio/
 
----
+## Projects shown
 
-## 🚀 Tech Stack
+- **Flagship:** Semai Ilmu
+- **Web apps:** Kalam, Pustaka Hadits, Earth Tuner, ZenSpace, AutoPoet
+- **Chrome extensions:** ContextReply AI, Typelet, Fillkeep, Saylet
+- **Software:** Seamless Loop Studio Pro, FieldProof
+- **Games:** Floor Zero
+- **Websites:** Digital Invitation, Undangan Resepsi, Najla Nails Art
 
-This project was built using modern web technologies focusing on performance and aesthetics:
+## How it is built
 
-* 🧱 **Core:** HTML5, Semantic Markup
-* 🎨 **Styling:** Tailwind CSS (Utility-first framework)
-* 🌌 **3D Graphics:** Three.js (Interactive Starfield Background)
-* 🖼️ **Icons:** FontAwesome v6.5.1
-* 🔠 **Fonts:** Google Fonts (Orbitron & Rajdhani)
+Plain HTML, CSS and JavaScript in one file, with no build step and no framework. The typeface is Archivo from Google Fonts.
 
----
+- English and Indonesian. The first visit follows the browser language, and the choice is remembered.
+- Works with a keyboard, without JavaScript, and with reduced motion turned on.
+- Project images are compressed WebP files and load as you scroll.
 
-## ✨ Key Features
+## Files
 
-* 🌌 **Immersive 3D Background:** A particle system simulating a starfield that reacts to mouse movement.
-* 🔮 **Glassmorphism UI:** Modern, translucent card design.
-* 🌐 **Bilingual Support:** Interactive English/Indonesian language switcher without page reload.
-* 📱 **Fully Responsive:** Optimized for both desktop and mobile devices.
-* 🔍 **SEO Optimized:** Complete Open Graph and Meta Tags integration.
+- `index.html`: the whole page
+- `img/`: project images and the link preview image
+- `GraphicaPro.png`: favicon
+- `office-desk.jpg`: original Graphica Pro photo (the page uses the small copy in `img/`)
 
----
+## Contact
 
-## 📂 Project Structure
+- Email: azfaribn@gmail.com
+- Instagram: [@azfaribn](https://instagram.com/azfaribn)
+- LinkedIn: [Almi Yudianto](https://linkedin.com/in/almi-yudianto)
 
-* `index.html`: The main entry point containing structure, styling, and logic.
-* `office-desk.jpg`: Personalized background asset for the Graphica Pro section.
-* `GraphicaPro.png`: Brand identity used as Favicon.
-
----
-
-## 📬 Contact
-
-Feel free to reach out for collaborations or just to say hi!
-
-* 📧 **Email:** azfaribn@gmail.com
-* 📷 **Instagram:** [@azfaribn](https://instagram.com/azfaribn)
-* 💼 **LinkedIn:** [Almi Yudianto](https://linkedin.com/in/almi-yudianto)
-
----
-
-© 2024 Almi Yudianto. All Rights Reserved.
+© Almi Yudianto. All rights reserved.

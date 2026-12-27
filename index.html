@@ -1,622 +1,499 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- --- SEO & META TAGS --- -->
-    <title>Almi Yudianto | Creative Developer & Graphica Pro Founder</title>
-    <meta name="description" content="Portfolio of Almi Yudianto (AzfarIbn) - Web Developer, Digital Creator, and Founder of Graphica Pro creative studio based in Bogor, Indonesia.">
-    <meta name="keywords" content="Almi Yudianto, AzfarIbn, Web Developer, Portfolio, Graphica Pro, Digital Creator, Bogor, Frontend Developer, Author, Spotify Artist">
-    <meta name="author" content="Almi Yudianto">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Almi Yudianto (AzfarIbn) | Web Developer &amp; Founder of Graphica Pro</title>
+<meta name="description" content="Portfolio of Almi Yudianto (AzfarIbn), a web developer in Bogor, Indonesia. Creator of Semai Ilmu, Chrome extensions, Windows software, games and websites.">
+<meta name="author" content="Almi Yudianto">
+<meta name="theme-color" content="#0a0e13">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://azfaribn.github.io/portfolio/">
+<link rel="icon" type="image/png" href="GraphicaPro.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://azfaribn.github.io/portfolio/">
+<meta property="og:title" content="Almi Yudianto (AzfarIbn) | Web Developer">
+<meta property="og:description" content="Portfolio of Almi Yudianto (AzfarIbn), a web developer in Bogor, Indonesia. Creator of Semai Ilmu, Chrome extensions, Windows software, games and websites.">
+<meta property="og:image" content="https://azfaribn.github.io/portfolio/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Almi Yudianto","alternateName":"AzfarIbn","url":"https://azfaribn.github.io/portfolio/","jobTitle":"Web Developer","address":{"@type":"PostalAddress","addressLocality":"Bogor","addressCountry":"ID"},"sameAs":["https://github.com/azfaribn","https://instagram.com/azfaribn","https://x.com/azfaribn_","https://amazon.com/author/azfaribn"]}</script>
+<script>
+/* Pilih bahasa sebelum halaman tampil supaya tidak berkedip. */
+(function(){var l;try{l=localStorage.getItem('preferredLang')}catch(e){}if(l!=='id'&&l!=='en')l=/^(id|in)\b/i.test(navigator.language||'')?'id':'en';document.documentElement.lang=l})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&amp;display=swap">
+<style>
+:root {
+  --bg: #0a0e13; --panel: #121920; --line: #2a3641; --text: #eef3f6; --soft: #a9b7c2; --accent: #5ad4e3;
+  --paper: #f5f8f6; --ink: #15241d; --ink-soft: #40544a; --leaf: #17694a; --leaf-dark: #0f4a35;
+  --bar: 64px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--bar) + 16px); -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 1.0625rem/1.6 Archivo, system-ui, sans-serif; }
+h1, h2, h3, h4, p, ul { margin: 0; }
+h1, h2, h3, h4 { font-stretch: 118%; font-weight: 700; line-height: 1.12; text-wrap: balance; }
+p { text-wrap: pretty; }
+ul { padding: 0; list-style: none; }
+img, iframe { display: block; max-width: 100%; }
+img { height: auto; }
+a { color: inherit; }
+main:focus { outline: none; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
 
-    <!-- Favicon (Hanya muncul di Tab Browser) -->
-    <link rel="icon" type="image/png" href="GraphicaPro.png">
+/* Bahasa: tampilkan hanya yang sesuai dengan <html lang>. */
+html[lang="en"] .id, html[lang="id"] .en { display: none; }
 
-    <!-- Open Graph / Facebook / WhatsApp Preview -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://azfaribn.github.io/portfolio/"> <!-- GANTI INI SETELAH DEPLOY -->
-    <meta property="og:title" content="Almi Yudianto | Creative Developer Portfolio">
-    <meta property="og:description" content="Discover the web projects, digital creations, books, and creative services of Almi Yudianto.">
-    <meta property="og:image" content="https://azfaribn.github.io/portfolio/office-desk.jpg"> 
+.wrap { width: min(100% - 40px, 1200px); margin-inline: auto; }
+.skip { position: absolute; left: 20px; top: -80px; z-index: 30; padding: 12px 16px; background: var(--text); color: var(--bg); border-radius: 6px; }
+.skip:focus { top: 10px; }
 
-    <!-- Twitter Card -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://azfaribn.github.io/portfolio/"> 
-    <meta property="twitter:title" content="Almi Yudianto | Creative Developer Portfolio">
-    <meta property="twitter:description" content="Discover the web projects, digital creations, and creative services of Almi Yudianto.">
-    <meta property="twitter:image" content="https://azfaribn.github.io/portfolio/office-desk.jpg"> 
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Font Awesome for Icons (UPDATED to v6.5.1 agar support logo X) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 10px 20px; border: 1px solid #5b6b78; border-radius: 6px; background: none; color: var(--text); font: 600 1rem/1.2 Archivo, system-ui, sans-serif; text-align: center; text-decoration: none; white-space: pre-wrap; cursor: pointer; transition: background-color .18s, border-color .18s, color .18s; }
+.btn:hover { background: #1b252e; border-color: var(--soft); }
+.btn.main { background: var(--accent); border-color: var(--accent); color: #06222a; }
+.btn.main:hover { background: #8be5f0; border-color: #8be5f0; }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
 
-    <!-- Three.js -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+.top { position: sticky; top: 0; z-index: 20; background: var(--bg); border-bottom: 1px solid var(--line); }
+.bar { display: flex; align-items: center; gap: 12px; min-height: var(--bar); }
+.brand { margin-right: auto; padding: 10px 0; font-stretch: 125%; font-weight: 800; font-size: 1.2rem; text-decoration: none; }
+.top nav ul { display: flex; gap: 4px; }
+.top nav a { display: flex; align-items: center; min-height: 44px; padding: 0 12px; text-decoration: none; color: var(--soft); transition: color .18s; }
+.top nav a:hover { color: var(--text); }
+.top .btn { min-height: 44px; padding: 8px 14px; font-size: .9375rem; }
+.burger { display: none; }
 
-    <style>
-        body {
-            font-family: 'Rajdhani', sans-serif;
-            background-color: #050505;
-            color: #ffffff;
-            overflow-x: hidden;
-        }
-        
-        h1, h2, h3, .brand-font {
-            font-family: 'Orbitron', sans-serif;
-        }
+.hero { position: relative; overflow: hidden; }
+.hero canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hero .wrap { position: relative; padding-block: clamp(64px, 11vw, 136px) clamp(56px, 8vw, 104px); }
+.hero h1 { font-size: clamp(2.6rem, 9.4vw, 7.4rem); font-stretch: 125%; font-weight: 800; line-height: .98; letter-spacing: -.025em; }
+.hero p { max-width: 38em; margin-top: 24px; font-size: clamp(1.125rem, 1.6vw, 1.3rem); color: #cfd9e0; }
 
-        #canvas-container {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            z-index: -1;
-            background: radial-gradient(circle at center, #1a1a2e 0%, #000000 100%);
-        }
+.flag { background: var(--paper); color: var(--ink); overflow: hidden; }
+.flag .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 5vw, 72px); align-items: center; padding-block: clamp(56px, 7vw, 96px); }
+.flag h2 { margin-block: 6px 16px; font-size: clamp(2.5rem, 5vw, 4rem); letter-spacing: -.02em; color: var(--leaf-dark); }
+.say > p { color: var(--ink-soft); font-size: 1.125rem; }
+.say > p:first-child, .say > p:nth-child(2) { color: var(--leaf); font-weight: 600; font-size: 1.0625rem; }
+.facts { margin-block: 24px 32px; border-top: 1px solid #c5d5cc; }
+.facts li { display: flex; align-items: baseline; gap: 16px; padding-block: 9px; border-bottom: 1px solid #c5d5cc; }
+.facts strong { flex: 0 0 2.6em; font-size: 1.4rem; font-stretch: 118%; font-variant-numeric: tabular-nums; color: var(--leaf-dark); line-height: 1.3; }
+.flag .btn.main { background: var(--leaf); border-color: var(--leaf); color: #fff; }
+.flag .btn.main:hover { background: var(--leaf-dark); border-color: var(--leaf-dark); }
+.flag :focus-visible { outline-color: var(--leaf-dark); }
+.show { position: relative; padding: 0 0 44px 44px; }
+.show .desk { width: 100%; border-radius: 10px; border: 1px solid #c5d5cc; box-shadow: 0 24px 48px -24px rgb(15 74 53 / .45); }
+.show .phone { position: absolute; left: 0; bottom: 0; width: 23%; border-radius: 16px; border: 4px solid var(--ink); }
 
-        /* Glassmorphism Cards */
-        .glass-card {
-            background: rgba(255, 255, 255, 0.03);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            transition: all 0.3s ease;
-        }
+.head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 20px 40px; padding-block: clamp(64px, 8vw, 104px) 8px; }
+.head h2, .studio h2, .links3 h2, .foot h2 { font-size: clamp(1.9rem, 3.6vw, 2.75rem); letter-spacing: -.015em; }
+.jump { display: flex; flex-wrap: wrap; gap: 8px; }
+.jump a { display: flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: 6px; color: var(--soft); text-decoration: none; transition: color .18s, border-color .18s; }
+.jump a:hover { color: var(--text); border-color: var(--soft); }
+.group { padding-top: 48px; }
+.group > h3 { padding-bottom: 20px; font-size: 1.5rem; }
+.grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 24px; }
+.card { grid-column: span 3; display: flex; flex-direction: column; overflow: hidden; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+.card.s { grid-column: span 2; }
+.card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-bottom: 1px solid var(--line); }
+.body { display: flex; flex-direction: column; flex: 1; gap: 8px; padding: 20px 22px 14px; }
+.body h4 { font-size: 1.25rem; }
+.body p { color: var(--soft); font-size: 1rem; line-height: 1.55; }
+.body .note { color: #f0c674; font-size: .9375rem; }
+.links { display: flex; flex-wrap: wrap; column-gap: 24px; margin-top: auto; }
+.links:empty { display: none; }
+.go { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent); font-weight: 600; text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 4px; white-space: pre; transition: text-decoration-color .18s; }
+.go:hover { text-decoration-color: currentColor; }
 
-        .glass-card:hover {
-            transform: translateY(-5px);
-            background: rgba(255, 255, 255, 0.07);
-            border-color: rgba(6, 182, 212, 0.5); /* Cyan border on hover */
-            box-shadow: 0 0 20px rgba(6, 182, 212, 0.2);
-        }
+.game { display: grid; grid-template-columns: 3fr 2fr; overflow: hidden; background: #160605; border: 1px solid #57201b; border-radius: 10px; }
+.game img { width: 100%; height: 100%; object-fit: cover; }
+.game .body { justify-content: center; gap: 14px; padding: 32px; }
+.game h4 { font-size: clamp(1.75rem, 3vw, 2.4rem); }
+.game .body p { color: #e0c6c2; }
+.game .body .note { color: #ff9d8f; font-size: 1rem; font-weight: 600; }
 
-        /* Custom Scrollbar */
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #0f172a;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #06b6d4;
-            border-radius: 4px;
-        }
+.studio { margin-top: clamp(72px, 9vw, 120px); background: var(--panel); border-block: 1px solid var(--line); }
+.studio .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 5vw, 72px); align-items: center; padding-block: clamp(48px, 6vw, 80px); }
+.studio img { width: 100%; border-radius: 10px; }
+.studio p { margin-block: 16px 20px; color: var(--soft); }
+.list li { border-bottom: 1px solid var(--line); }
+.list a { display: flex; align-items: center; justify-content: space-between; min-height: 46px; text-decoration: none; transition: color .18s; }
+.list a:hover { color: var(--accent); }
 
-        .neon-text {
-            text-shadow: 0 0 10px rgba(6, 182, 212, 0.7);
-        }
+.links3 { padding-block: clamp(64px, 8vw, 104px); }
+.cols { display: grid; grid-template-columns: 1fr 1fr 1.4fr; gap: 40px clamp(32px, 4vw, 56px); margin-top: 36px; }
+.cols h3, .foot h3 { padding-bottom: 12px; font-size: 1.125rem; }
+.cols iframe { width: 100%; border: 0; border-radius: 12px; }
 
-        /* --- Language Switching Styles --- */
-        .lang-id {
-            display: none;
-        }
-        
-        body.id-active .lang-en {
-            display: none;
-        }
-        body.id-active .lang-id {
-            display: inline; 
-        }
-        body.id-active div.lang-id, 
-        body.id-active p.lang-id,
-        body.id-active ul.lang-id {
-            display: block;
-        }
+.foot { border-top: 1px solid var(--line); }
+.foot .wrap { display: grid; grid-template-columns: 3fr 2fr; gap: 48px clamp(32px, 6vw, 96px); padding-block: clamp(56px, 7vw, 88px) 32px; }
+.foot p { margin-top: 14px; color: var(--soft); }
+.foot .fine { grid-column: 1 / -1; font-size: .9375rem; }
 
-    </style>
+@media (max-width: 900px) {
+  .flag .wrap, .studio .wrap, .game, .foot .wrap { grid-template-columns: minmax(0, 1fr); }
+  .card, .card.s { grid-column: span 3; }
+  .cols { grid-template-columns: 1fr 1fr; }
+  .music { grid-column: 1 / -1; }
+  .game .body { padding: 24px; }
+}
+@media (max-width: 760px) {
+  .js .burger { display: inline-flex; }
+  .js .top nav { display: none; position: absolute; inset: 100% 0 auto; background: var(--bg); border-bottom: 1px solid var(--line); }
+  .js .top nav.open { display: block; }
+  .js .top nav ul { flex-direction: column; padding: 8px 20px 16px; }
+  .js .top nav a { min-height: 48px; padding: 0; font-size: 1.125rem; color: var(--text); }
+  html:not(.js) .bar { flex-wrap: wrap; padding-block: 8px; }
+}
+@media (max-width: 600px) {
+  .grid { gap: 20px; }
+  .card, .card.s { grid-column: 1 / -1; }
+  .cols { grid-template-columns: minmax(0, 1fr); }
+  .show { padding: 0 0 28px 24px; }
+  .cta .btn { flex: 1 1 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+</style>
 </head>
-<body class="antialiased selection:bg-cyan-500 selection:text-white">
+<body>
+<a class="skip" href="#main"><span class="en" lang="en">Skip to content</span><span class="id" lang="id">Lompat ke isi</span></a>
 
-    <!-- 3D Canvas Background -->
-    <div id="canvas-container"></div>
-
-    <!-- Navigation -->
-    <nav class="fixed w-full z-50 top-0 start-0 border-b border-white/10 bg-black/50 backdrop-blur-md">
-        <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
-            <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse">
-                <span class="self-center text-2xl font-bold whitespace-nowrap text-cyan-400 brand-font tracking-wider">AZFAR<span class="text-white">IBN</span></span>
-            </a>
-            <div class="flex md:order-2 items-center gap-2 md:gap-0 rtl:space-x-reverse">
-                <!-- Language Switcher Button -->
-                <button id="lang-toggle" type="button" class="mr-2 md:mr-4 text-gray-300 hover:text-white border border-gray-700 hover:bg-gray-800 focus:ring-4 focus:outline-none focus:ring-gray-300 font-medium rounded-lg text-sm px-3 py-2 text-center transition-all flex items-center gap-2">
-                    <i class="fa-solid fa-language"></i>
-                    <span class="lang-en font-bold text-cyan-400">EN</span><span class="lang-en text-gray-500">|</span><span class="lang-en">ID</span>
-                    <span class="lang-id">EN</span><span class="lang-id text-gray-500">|</span><span class="lang-id font-bold text-cyan-400">ID</span>
-                </button>
-
-                <a href="#contact" class="text-white bg-gradient-to-r from-cyan-500 to-blue-600 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center transition-all shadow-[0_0_15px_rgba(6,182,212,0.5)]">
-                    <span class="lang-en">Contact Me</span>
-                    <span class="lang-id">Kontak Saya</span>
-                </a>
-                <button data-collapse-toggle="navbar-sticky" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-400 rounded-lg md:hidden hover:bg-gray-700 focus:outline-none md:ml-2" aria-controls="navbar-sticky" aria-expanded="false" id="menu-toggle">
-                    <span class="sr-only">Open main menu</span>
-                    <i class="fa-solid fa-bars text-xl"></i>
-                </button>
-            </div>
-            <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-sticky">
-                <ul class="flex flex-col p-4 md:p-0 mt-4 font-medium border border-gray-700 rounded-lg bg-gray-900/80 md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-transparent">
-                    <li><a href="#home" class="block py-2 px-3 text-white hover:text-cyan-400 transition-colors"><span class="lang-en">Home</span><span class="lang-id">Beranda</span></a></li>
-                    <li><a href="#projects" class="block py-2 px-3 text-white hover:text-cyan-400 transition-colors"><span class="lang-en">Projects</span><span class="lang-id">Proyek</span></a></li>
-                    <li><a href="#graphica" class="block py-2 px-3 text-white hover:text-cyan-400 transition-colors">Graphica Pro</a></li>
-                    <li><a href="#socials" class="block py-2 px-3 text-white hover:text-cyan-400 transition-colors"><span class="lang-en">Socials</span><span class="lang-id">Sosial Media</span></a></li>
-                </ul>
-            </div>
-        </div>
+<header class="top" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top">AzfarIbn</a>
+    <nav id="menu" aria-label="Menu">
+      <ul>
+        <li><a href="#projects"><span class="en" lang="en">Projects</span><span class="id" lang="id">Proyek</span></a></li>
+        <li><a href="#graphica">Graphica Pro</a></li>
+        <li><a href="#links"><span class="en" lang="en">Links</span><span class="id" lang="id">Tautan</span></a></li>
+        <li><a href="#contact"><span class="en" lang="en">Contact</span><span class="id" lang="id">Kontak</span></a></li>
+      </ul>
     </nav>
+    <button class="btn lang" id="lang" type="button"><span class="en" lang="id">Bahasa Indonesia</span><span class="id" lang="en">English</span></button>
+    <button class="btn burger" id="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</header>
 
-    <!-- Hero Section -->
-    <section id="home" class="min-h-screen flex items-center justify-center relative pt-20">
-        <div class="text-center px-4 max-w-4xl mx-auto z-10">
-            <div class="mb-4 inline-block px-4 py-1 rounded-full border border-cyan-500/50 bg-cyan-900/20 text-cyan-300 text-sm tracking-widest uppercase animate-pulse">
-                <span class="lang-en">Available for Hire</span>
-                <span class="lang-id">Tersedia untuk Direkrut</span>
-            </div>
-            <h1 class="mb-4 text-5xl md:text-7xl font-extrabold tracking-tight leading-none text-white neon-text">
-                ALMI <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-600">YUDIANTO</span>
-            </h1>
-            <p class="mb-8 text-lg font-normal text-gray-300 lg:text-xl sm:px-16 xl:px-48">
-                <span class="lang-en">Web Developer | Digital Creator | Founder of Graphica Pro</span>
-                <span class="lang-id">Pengembang Web | Kreator Digital | Pendiri Graphica Pro</span>
-            </p>
-            <div class="flex flex-col mb-8 lg:mb-16 space-y-4 sm:flex-row sm:justify-center sm:space-y-0 sm:space-x-4">
-                <a href="#projects" class="inline-flex justify-center items-center py-3 px-5 text-base font-medium text-center text-white rounded-lg bg-cyan-600 hover:bg-cyan-700 focus:ring-4 focus:ring-cyan-900 transition-all border border-cyan-500 hover:shadow-[0_0_20px_rgba(6,182,212,0.6)]">
-                    <span class="lang-en">View My Work</span>
-                    <span class="lang-id">Lihat Karya Saya</span>
-                    <i class="fa-solid fa-arrow-right ml-2"></i>
-                </a>
-                <a href="https://saweria.co/azfaribn" target="_blank" class="inline-flex justify-center items-center py-3 px-5 text-base font-medium text-center text-gray-900 rounded-lg border border-gray-300 hover:bg-gray-100 focus:ring-4 focus:ring-gray-100 bg-white transition-all">
-                    <i class="fa-solid fa-heart text-red-500 mr-2"></i> <span class="lang-en">Support Me</span><span class="lang-id">Dukung Saya</span>
-                </a>
-            </div>
-            
-            <!-- Quick Link Icons -->
-            <div class="flex justify-center space-x-6 text-2xl text-gray-400">
-                <a href="https://github.com/azfaribn" target="_blank" class="hover:text-white transition-colors hover:scale-110"><i class="fa-brands fa-github"></i></a>
-                <a href="https://amazon.com/author/azfaribn" target="_blank" class="hover:text-yellow-500 transition-colors hover:scale-110"><i class="fa-brands fa-amazon"></i></a>
-                <a href="https://www.wattpad.com/user/AzfarIbn" target="_blank" class="hover:text-orange-500 transition-colors hover:scale-110"><i class="fa-solid fa-book-open"></i></a>
-                <a href="https://azfaribn.tumblr.com/" target="_blank" class="hover:text-blue-400 transition-colors hover:scale-110"><i class="fa-brands fa-tumblr"></i></a>
-            </div>
+<main id="main" tabindex="-1">
+  <section class="hero">
+    <canvas id="stars" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <h1>Almi Yudianto</h1>
+      <p class="en" lang="en">I build web apps, Chrome extensions, Windows software and games from Bogor, Indonesia, and I run the design studio Graphica Pro.</p><p class="id" lang="id">Saya membuat aplikasi web, ekstensi Chrome, perangkat lunak Windows, dan game dari Bogor, Indonesia, serta menjalankan studio desain Graphica Pro.</p>
+      <div class="cta">
+        <a class="btn main" href="#projects"><span class="en" lang="en">See my projects</span><span class="id" lang="id">Lihat proyek saya</span></a>
+        <a class="btn" href="#contact"><span class="en" lang="en">Hire me</span><span class="id" lang="id">Ajak kerja sama</span></a>
+      </div>
+    </div>
+  </section>
+
+  <div id="projects">
+    <section class="flag" id="semai-ilmu" aria-labelledby="semai-t">
+      <div class="wrap">
+        <div class="say">
+          <p class="en" lang="en">The project I am proudest of</p><p class="id" lang="id">Proyek yang paling saya banggakan</p>
+          <h2 id="semai-t">Semai Ilmu</h2>
+          <p class="en" lang="en">A free learning platform for Indonesian children, from primary school to senior high. No sign-up, no ads, no trackers, and it keeps working when the internet drops.</p><p class="id" lang="id">Platform belajar gratis untuk anak Indonesia, dari SD sampai SMA/SMK. Tanpa pendaftaran, tanpa iklan, tanpa pelacak, dan tetap bisa dipakai saat internet terputus.</p>
+          <ul class="facts"><li><strong>410</strong> <span class="en" lang="en">lessons in 16 subjects</span><span class="id" lang="id">pelajaran dalam 16 bidang</span></li><li><strong>66</strong> <span class="en" lang="en">hands-on activities</span><span class="id" lang="id">praktik interaktif</span></li><li><strong>6</strong> <span class="en" lang="en">exam simulations, from TKA to IELTS</span><span class="id" lang="id">simulasi ujian, dari TKA sampai IELTS</span></li><li><strong>7</strong> <span class="en" lang="en">languages for speaking practice</span><span class="id" lang="id">bahasa untuk latihan bicara</span></li></ul>
+          <a class="btn main" href="https://semaiilmu.pages.dev/" target="_blank" rel="noopener"><span class="en" lang="en">Open Semai Ilmu</span><span class="id" lang="id">Buka Semai Ilmu</span><span aria-hidden="true"> ↗</span></a>
         </div>
+        <div class="show">
+          <img class="desk" src="img/semai-ilmu.webp" width="1440" height="900" alt="Semai Ilmu home page: children flying a kite and reading under a tree beside rice terraces" data-id="Beranda Semai Ilmu: anak-anak bermain layangan dan membaca di bawah pohon di tepi sawah" fetchpriority="high">
+          <img class="phone" src="img/semai-ilmu-mobile.webp" width="468" height="1013" alt="Semai Ilmu on a phone" data-id="Semai Ilmu di ponsel">
+        </div>
+      </div>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="py-20 px-4">
-        <div class="max-w-screen-xl mx-auto">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-5xl font-bold mb-4 text-white">Featured <span class="text-cyan-400">Projects</span></h2>
-                <p class="text-gray-400 max-w-2xl mx-auto lang-en">A collection of web applications and websites I have developed.</p>
-                <p class="text-gray-400 max-w-2xl mx-auto lang-id">Koleksi aplikasi web dan website yang telah saya kembangkan.</p>
+    <div class="wrap">
+      <div class="head">
+        <h2><span class="en" lang="en">More projects</span><span class="id" lang="id">Proyek lainnya</span></h2>
+        <ul class="jump" aria-label="Project types" data-id="Jenis proyek"><li><a href="#web-apps"><span class="en" lang="en">Web apps</span><span class="id" lang="id">Aplikasi web</span></a></li><li><a href="#extensions"><span class="en" lang="en">Chrome extensions</span><span class="id" lang="id">Ekstensi Chrome</span></a></li><li><a href="#software"><span class="en" lang="en">Software</span><span class="id" lang="id">Perangkat lunak</span></a></li><li><a href="#games"><span class="en" lang="en">Games</span><span class="id" lang="id">Game</span></a></li><li><a href="#websites"><span class="en" lang="en">Websites</span><span class="id" lang="id">Situs web</span></a></li></ul>
+      </div>
+
+        <section class="group" id="web-apps" aria-labelledby="web-apps-t">
+          <h3 id="web-apps-t"><span class="en" lang="en">Web apps</span><span class="id" lang="id">Aplikasi web</span></h3>
+          <div class="grid">
+          <article class="card ">
+            <img src="img/kalam.webp" alt="" width="1000" height="625" loading="lazy" decoding="async">
+            <div class="body">
+              <h4>Kalam</h4>
+              <p class="en" lang="en">Learn to speak Arabic, both Fusha and Ammiyah: shadowing with a pronunciation score, voice roleplay, reading practice and more than 1,000 words.</p><p class="id" lang="id">Belajar berbicara bahasa Arab Fusha dan Ammiyah: shadowing dengan skor pelafalan, roleplay suara, latihan baca, dan 1000+ kosakata.</p>
+              <p class="links"><a class="go" href="https://kalamyuk.netlify.app/" target="_blank" rel="noopener"><span class="en" lang="en">Visit site</span><span class="id" lang="id">Kunjungi situs</span><span aria-hidden="true"> ↗</span></a></p>
             </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Project Card Template -->
-                <div class="glass-card rounded-xl p-6 relative overflow-hidden group">
-                    <div class="absolute top-0 right-0 p-3 opacity-20 group-hover:opacity-100 transition-opacity">
-                        <i class="fa-solid fa-code text-4xl text-cyan-400"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold mb-2 text-white group-hover:text-cyan-300 transition-colors">Pustaka Hadits</h3>
-                    <p class="text-gray-400 mb-4 text-sm lang-en">Complete digital hadith reference for Indonesia.</p>
-                    <p class="text-gray-400 mb-4 text-sm lang-id">Referensi hadits digital lengkap untuk Indonesia.</p>
-                    <div class="flex flex-wrap gap-2 mb-6">
-                        <span class="text-xs bg-cyan-900/50 text-cyan-300 px-2 py-1 rounded border border-cyan-800">Next.js</span>
-                        <span class="text-xs bg-cyan-900/50 text-cyan-300 px-2 py-1 rounded border border-cyan-800">API</span>
-                    </div>
-                    <a href="https://pustaka-hadits-indonesia.vercel.app/" target="_blank" class="text-cyan-400 hover:text-white font-semibold inline-flex items-center">
-                        <span class="lang-en">Visit Site</span><span class="lang-id">Kunjungi Situs</span> <i class="fa-solid fa-external-link-alt ml-2"></i>
-                    </a>
-                </div>
-
-                <div class="glass-card rounded-xl p-6 relative overflow-hidden group">
-                    <div class="absolute top-0 right-0 p-3 opacity-20 group-hover:opacity-100 transition-opacity">
-                        <i class="fa-solid fa-globe text-4xl text-green-400"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold mb-2 text-white group-hover:text-green-300 transition-colors">Earth Tuner</h3>
-                    <p class="text-gray-400 mb-4 text-sm lang-en">Interactive earth-themed visualization or tool.</p>
-                    <p class="text-gray-400 mb-4 text-sm lang-id">Visualisasi atau tool interaktif bertema bumi.</p>
-                    <a href="https://earth-tuner.vercel.app/" target="_blank" class="text-green-400 hover:text-white font-semibold inline-flex items-center">
-                        <span class="lang-en">Visit Site</span><span class="lang-id">Kunjungi Situs</span> <i class="fa-solid fa-external-link-alt ml-2"></i>
-                    </a>
-                </div>
-
-                <div class="glass-card rounded-xl p-6 relative overflow-hidden group">
-                    <div class="absolute top-0 right-0 p-3 opacity-20 group-hover:opacity-100 transition-opacity">
-                        <i class="fa-solid fa-leaf text-4xl text-emerald-400"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold mb-2 text-white group-hover:text-emerald-300 transition-colors">Digital Invitation</h3>
-                    <p class="text-gray-400 mb-4 text-sm lang-en">Elegant digital invitation website.</p>
-                    <p class="text-gray-400 mb-4 text-sm lang-id">Website undangan digital yang elegan.</p>
-                    <a href="https://invitation-nikah.netlify.app/" target="_blank" class="text-emerald-400 hover:text-white font-semibold inline-flex items-center">
-                        <span class="lang-en">Visit Site</span><span class="lang-id">Kunjungi Situs</span> <i class="fa-solid fa-external-link-alt ml-2"></i>
-                    </a>
-                </div>
-
-                <div class="glass-card rounded-xl p-6 relative overflow-hidden group">
-                    <div class="absolute top-0 right-0 p-3 opacity-20 group-hover:opacity-100 transition-opacity">
-                        <i class="fa-solid fa-spa text-4xl text-purple-400"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold mb-2 text-white group-hover:text-purple-300 transition-colors">ZenSpace</h3>
-                    <p class="text-gray-400 mb-4 text-sm lang-en">A digital space for relaxation and focus.</p>
-                    <p class="text-gray-400 mb-4 text-sm lang-id">Ruang digital untuk relaksasi dan fokus.</p>
-                    <a href="https://azfaribn.github.io/ZenSpace/" target="_blank" class="text-purple-400 hover:text-white font-semibold inline-flex items-center">
-                        <span class="lang-en">Visit Site</span><span class="lang-id">Kunjungi Situs</span> <i class="fa-solid fa-external-link-alt ml-2"></i>
-                    </a>
-                </div>
-
-                <div class="glass-card rounded-xl p-6 relative overflow-hidden group">
-                    <div class="absolute top-0 right-0 p-3 opacity-20 group-hover:opacity-100 transition-opacity">
-                        <i class="fa-solid fa-pen-nib text-4xl text-yellow-400"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold mb-2 text-white group-hover:text-yellow-300 transition-colors">AutoPoet</h3>
-                    <p class="text-gray-400 mb-4 text-sm lang-en">Automatic poem or writing generator.</p>
-                    <p class="text-gray-400 mb-4 text-sm lang-id">Generator puisi atau tulisan otomatis.</p>
-                    <a href="https://autopoet.netlify.app/" target="_blank" class="text-yellow-400 hover:text-white font-semibold inline-flex items-center">
-                        <span class="lang-en">Visit Site</span><span class="lang-id">Kunjungi Situs</span> <i class="fa-solid fa-external-link-alt ml-2"></i>
-                    </a>
-                </div>
-
-                <div class="glass-card rounded-xl p-6 relative overflow-hidden group">
-                    <div class="absolute top-0 right-0 p-3 opacity-20 group-hover:opacity-100 transition-opacity">
-                        <i class="fa-solid fa-heart text-4xl text-pink-400"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold mb-2 text-white group-hover:text-pink-300 transition-colors">Undangan Resepsi</h3>
-                    <p class="text-gray-400 mb-4 text-sm lang-en">Elegant minimalist digital invitation website.</p>
-                    <p class="text-gray-400 mb-4 text-sm lang-id">Website undangan digital minimalis yang elegan.</p>
-                    <a href="https://undangan-resepsi.netlify.app/" target="_blank" class="text-pink-400 hover:text-white font-semibold inline-flex items-center">
-                        <span class="lang-en">Visit Site</span><span class="lang-id">Kunjungi Situs</span> <i class="fa-solid fa-external-link-alt ml-2"></i>
-                    </a>
-                </div>
-                 <div class="glass-card rounded-xl p-6 relative overflow-hidden group">
-                    <div class="absolute top-0 right-0 p-3 opacity-20 group-hover:opacity-100 transition-opacity">
-                        <i class="fa-solid fa-hand-sparkles text-4xl text-rose-400"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold mb-2 text-white group-hover:text-rose-300 transition-colors">Najla Nails Art</h3>
-                    <p class="text-gray-400 mb-4 text-sm lang-en">Nail art and beauty portfolio.</p>
-                    <p class="text-gray-400 mb-4 text-sm lang-id">Portofolio seni kuku dan kecantikan.</p>
-                    <a href="https://najlanailsart.netlify.app/" target="_blank" class="text-rose-400 hover:text-white font-semibold inline-flex items-center">
-                        <span class="lang-en">Visit Site</span><span class="lang-id">Kunjungi Situs</span> <i class="fa-solid fa-external-link-alt ml-2"></i>
-                    </a>
-                </div>
+          </article>
+          <article class="card ">
+            <img src="img/pustaka-hadits.webp" alt="" width="1000" height="625" loading="lazy" decoding="async">
+            <div class="body">
+              <h4>Pustaka Hadits</h4>
+              <p class="en" lang="en">65,831 hadith from ten books, in Arabic with Indonesian translation. Search by number, by word, or by Arabic text without vowel marks.</p><p class="id" lang="id">65.831 hadits dari sepuluh kitab, teks Arab dan terjemahan Indonesia. Cari dengan nomor, kata, atau teks Arab tanpa harakat.</p>
+              <p class="links"><a class="go" href="https://pustaka-hadits-indonesia.vercel.app/" target="_blank" rel="noopener"><span class="en" lang="en">Visit site</span><span class="id" lang="id">Kunjungi situs</span><span aria-hidden="true"> ↗</span></a></p>
             </div>
-        </div>
-    </section>
-
-    <!-- Graphica Pro Section (Updated Image) -->
-    <section id="graphica" class="py-20 bg-gradient-to-b from-transparent to-black/80">
-        <div class="container mx-auto px-4">
-            <div class="glass-card rounded-3xl p-8 md:p-12 border-l-4 border-l-orange-500">
-                <div class="flex flex-col md:flex-row items-center gap-10">
-                    <div class="md:w-1/2">
-                        <h2 class="text-4xl font-bold mb-4 flex items-center gap-3">
-                            <i class="fa-solid fa-layer-group text-orange-500"></i> GRAPHICA PRO
-                        </h2>
-                        <p class="text-gray-300 text-lg mb-6 leading-relaxed lang-en">
-                            A creative digital company providing high-quality graphic assets, design tutorials, and professional creative services.
-                        </p>
-                        <p class="text-gray-300 text-lg mb-6 leading-relaxed lang-id">
-                            Perusahaan digital kreatif yang menyediakan aset grafis berkualitas tinggi, tutorial desain, dan layanan kreatif profesional.
-                        </p>
-                        <div class="grid grid-cols-2 gap-4 mb-6">
-                            <a href="https://graphicapro.gumroad.com/" target="_blank" class="flex items-center gap-2 text-gray-400 hover:text-orange-400 transition-colors"><i class="fa-solid fa-store"></i> Gumroad Store</a>
-                            <a href="https://www.youtube.com/@GraphicaProID" target="_blank" class="flex items-center gap-2 text-gray-400 hover:text-red-500 transition-colors"><i class="fa-brands fa-youtube"></i> YouTube</a>
-                            <a href="https://www.patreon.com/c/GraphicaPro" target="_blank" class="flex items-center gap-2 text-gray-400 hover:text-orange-300 transition-colors"><i class="fa-brands fa-patreon"></i> Patreon</a>
-                            <a href="https://id.pinterest.com/graphicaprostudio/" target="_blank" class="flex items-center gap-2 text-gray-400 hover:text-red-400 transition-colors"><i class="fa-brands fa-pinterest"></i> Pinterest</a>
-                        </div>
-                        <div class="flex gap-4">
-                            <a href="https://www.instagram.com/graphicapro.store" class="bg-gradient-to-r from-orange-500 to-pink-500 p-2 rounded-full hover:scale-110 transition-transform"><i class="fa-brands fa-instagram text-white"></i></a>
-                            <a href="https://www.facebook.com/graphicapro" class="bg-blue-600 p-2 rounded-full hover:scale-110 transition-transform"><i class="fa-brands fa-facebook-f text-white"></i></a>
-                        </div>
-                    </div>
-                    
-                    <!-- FOTO MEJA KERJA ANDA (Updated) -->
-                    <div class="md:w-1/2 w-full h-64 md:h-80 bg-black/50 rounded-xl border border-gray-700 flex items-center justify-center relative overflow-hidden group">
-                        <!-- Menggunakan file office-desk.jpg yang sudah Anda upload -->
-                        <div class="absolute inset-0 bg-[url('office-desk.jpg')] bg-cover bg-center opacity-70 group-hover:scale-110 transition-transform duration-700"></div>
-                        <div class="relative z-10 text-center">
-                            <h3 class="text-2xl font-bold text-white mb-2 shadow-black drop-shadow-md">Creative Studio</h3>
-                            <span class="text-orange-400 font-semibold drop-shadow-md">Indonesia</span>
-                        </div>
-                    </div>
-                </div>
+          </article>
+          <article class="card s">
+            <img src="img/earth-tuner.webp" alt="" width="1000" height="625" loading="lazy" decoding="async">
+            <div class="body">
+              <h4>Earth Tuner</h4>
+              <p class="en" lang="en">Spin a 3D globe, tap a green dot, and listen to a live radio station from that place.</p><p class="id" lang="id">Putar bola dunia 3D, ketuk titik hijau, dan dengarkan siaran radio langsung dari tempat itu.</p>
+              <p class="links"><a class="go" href="https://earth-tuner.vercel.app/" target="_blank" rel="noopener"><span class="en" lang="en">Visit site</span><span class="id" lang="id">Kunjungi situs</span><span aria-hidden="true"> ↗</span></a></p>
             </div>
-        </div>
-    </section>
-
-    <!-- Content & Socials Grid -->
-    <section id="socials" class="py-20 px-4">
-        <div class="max-w-4xl mx-auto">
-            <h2 class="text-3xl font-bold text-center mb-12">Connect & <span class="text-cyan-400">Content</span></h2>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
-                <!-- Personal Content -->
-                <div class="glass-card p-6 rounded-xl h-full">
-                    <h3 class="text-xl font-semibold mb-4 text-cyan-300 border-b border-gray-700 pb-2 lang-en">My Content</h3>
-                    <h3 class="text-xl font-semibold mb-4 text-cyan-300 border-b border-gray-700 pb-2 lang-id">Konten Saya</h3>
-                    <ul class="space-y-3">
-                        <li>
-                            <a href="https://amazon.com/author/azfaribn" target="_blank" class="flex items-center justify-between p-3 rounded bg-white/5 hover:bg-white/10 transition-colors group">
-                                <span><i class="fa-brands fa-amazon mr-2 text-yellow-500 group-hover:scale-110 transition-transform"></i> Published Books</span>
-                                <i class="fa-solid fa-arrow-right text-xs"></i>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://azfaribn-shop.fourthwall.com/" target="_blank" class="flex items-center justify-between p-3 rounded bg-white/5 hover:bg-white/10 transition-colors">
-                                <span><i class="fa-solid fa-shirt mr-2 text-purple-400"></i> Merchandise Shop</span>
-                                <i class="fa-solid fa-arrow-right text-xs"></i>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://azfarnote.blogspot.com/" target="_blank" class="flex items-center justify-between p-3 rounded bg-white/5 hover:bg-white/10 transition-colors">
-                                <span><i class="fa-brands fa-blogger mr-2 text-orange-400"></i> Blog / Notes</span>
-                                <i class="fa-solid fa-arrow-right text-xs"></i>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://www.wattpad.com/user/AzfarIbn" target="_blank" class="flex items-center justify-between p-3 rounded bg-white/5 hover:bg-white/10 transition-colors">
-                                <span><i class="fa-solid fa-book mr-2 text-yellow-400"></i> Wattpad Stories</span>
-                                <i class="fa-solid fa-arrow-right text-xs"></i>
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-
-                <!-- Social Media -->
-                <div class="glass-card p-6 rounded-xl h-full">
-                    <h3 class="text-xl font-semibold mb-4 text-blue-300 border-b border-gray-700 pb-2 lang-en">Social Media</h3>
-                    <h3 class="text-xl font-semibold mb-4 text-blue-300 border-b border-gray-700 pb-2 lang-id">Sosial Media</h3>
-                    <div class="grid grid-cols-3 gap-4 text-center">
-                        <a href="https://instagram.com/azfaribn" class="p-4 rounded-lg bg-gray-800 hover:bg-gradient-to-tr hover:from-yellow-400 hover:via-red-500 hover:to-purple-500 transition-all group">
-                            <i class="fa-brands fa-instagram text-2xl mb-1 group-hover:text-white"></i>
-                            <div class="text-xs text-gray-400 group-hover:text-white">IG</div>
-                        </a>
-                        <a href="https://twitter.com/azfaribn_" class="p-4 rounded-lg bg-gray-800 hover:bg-black transition-all group">
-                            <i class="fa-brands fa-x-twitter text-2xl mb-1 group-hover:text-white"></i>
-                            <div class="text-xs text-gray-400 group-hover:text-white">X</div>
-                        </a>
-                        <a href="https://facebook.com/azfaribn" class="p-4 rounded-lg bg-gray-800 hover:bg-blue-600 transition-all group">
-                            <i class="fa-brands fa-facebook text-2xl mb-1 group-hover:text-white"></i>
-                            <div class="text-xs text-gray-400 group-hover:text-white">FB</div>
-                        </a>
-                        <a href="https://threads.com/@azfaribn" class="p-4 rounded-lg bg-gray-800 hover:bg-black transition-all group">
-                            <i class="fa-brands fa-threads text-2xl mb-1 group-hover:text-white"></i>
-                            <div class="text-xs text-gray-400 group-hover:text-white">Threads</div>
-                        </a>
-                        <a href="https://youtube.com/azfaribn" class="p-4 rounded-lg bg-gray-800 hover:bg-red-600 transition-all group">
-                            <i class="fa-brands fa-youtube text-2xl mb-1 group-hover:text-white"></i>
-                            <div class="text-xs text-gray-400 group-hover:text-white">YT</div>
-                        </a>
-                        <a href="https://twitch.tv/azfaribn" class="p-4 rounded-lg bg-gray-800 hover:bg-purple-600 transition-all group">
-                            <i class="fa-brands fa-twitch text-2xl mb-1 group-hover:text-white"></i>
-                            <div class="text-xs text-gray-400 group-hover:text-white">Twitch</div>
-                        </a>
-                    </div>
-                </div>
+          </article>
+          <article class="card s">
+            <img src="img/zenspace.webp" alt="" width="1000" height="625" loading="lazy" decoding="async">
+            <div class="body">
+              <h4>ZenSpace</h4>
+              <p class="en" lang="en">Mix rain, forest, café and lo-fi sounds next to a Pomodoro timer.</p><p class="id" lang="id">Campur suara hujan, hutan, kafe, dan lo-fi di samping timer Pomodoro.</p>
+              <p class="links"><a class="go" href="https://azfaribn.github.io/ZenSpace/" target="_blank" rel="noopener"><span class="en" lang="en">Visit site</span><span class="id" lang="id">Kunjungi situs</span><span aria-hidden="true"> ↗</span></a></p>
             </div>
-
-            <!-- Spotify Embed Section -->
-            <div class="glass-card p-6 rounded-xl w-full">
-                <h3 class="text-xl font-semibold mb-4 text-green-400 border-b border-gray-700 pb-2 flex items-center gap-2">
-                    <i class="fa-brands fa-spotify"></i> <span class="lang-en">Listen on Spotify</span><span class="lang-id">Dengar di Spotify</span>
-                </h3>
-                <div class="w-full overflow-hidden rounded-xl">
-                    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/artist/1R0XXJGTonAhUz0thaiEdn?utm_source=generator&autoplay=1" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-                </div>
+          </article>
+          <article class="card s">
+            <img src="img/autopoet.webp" alt="" width="1000" height="625" loading="lazy" decoding="async">
+            <div class="body">
+              <h4>AutoPoet</h4>
+              <p class="en" lang="en">Pick a theme, a style and a length, and it writes Indonesian poems into a feed on a schedule.</p><p class="id" lang="id">Pilih tema, gaya, dan panjangnya, lalu puisi ditulis otomatis ke feed secara berkala.</p>
+              <p class="links"><a class="go" href="https://autopoet.netlify.app/" target="_blank" rel="noopener"><span class="en" lang="en">Visit site</span><span class="id" lang="id">Kunjungi situs</span><span aria-hidden="true"> ↗</span></a></p>
             </div>
+          </article>
+          </div>
+        </section>
 
-        </div>
-    </section>
-
-    <!-- Support Section -->
-    <section id="support" class="py-16">
-        <div class="text-center max-w-2xl mx-auto px-4">
-            <h2 class="text-2xl font-bold mb-6 lang-en">Support My Work</h2>
-            <h2 class="text-2xl font-bold mb-6 lang-id">Dukung Karya Saya</h2>
-            <div class="flex flex-wrap justify-center gap-4">
-                 <a href="https://www.paypal.me/aldianfs" target="_blank" class="px-6 py-3 rounded-full bg-blue-500 text-white font-bold hover:bg-blue-400 transition-colors shadow-lg shadow-blue-500/20">
-                    <i class="fa-brands fa-paypal mr-2"></i> Paypal
-                </a>
-                <a href="https://saweria.co/azfaribn" target="_blank" class="px-6 py-3 rounded-full bg-yellow-500 text-black font-bold hover:bg-yellow-400 transition-colors shadow-lg shadow-yellow-500/20">
-                    <i class="fa-solid fa-gift mr-2"></i> Saweria
-                </a>
-                <a href="https://ko-fi.com/azfaribn" target="_blank" class="px-6 py-3 rounded-full bg-sky-500 text-white font-bold hover:bg-sky-400 transition-colors shadow-lg shadow-sky-500/20">
-                    <i class="fa-solid fa-coffee mr-2"></i> Ko-Fi
-                </a>
-                <a href="https://www.patreon.com/azfaribn" target="_blank" class="px-6 py-3 rounded-full bg-red-500 text-white font-bold hover:bg-red-400 transition-colors shadow-lg shadow-red-500/20">
-                    <i class="fa-brands fa-patreon mr-2"></i> Patreon
-                </a>
+        <section class="group" id="extensions" aria-labelledby="extensions-t">
+          <h3 id="extensions-t"><span class="en" lang="en">Chrome extensions</span><span class="id" lang="id">Ekstensi Chrome</span></h3>
+          <div class="grid">
+          <article class="card ">
+            <img src="img/contextreply.webp" alt="" width="1000" height="625" loading="lazy" decoding="async">
+            <div class="body">
+              <h4>ContextReply AI</h4>
+              <p class="en" lang="en">Drafts a reply beside the email or page you are reading, using your own AI key.</p><p class="id" lang="id">Menyusun balasan di samping email atau halaman yang sedang dibaca, memakai kunci AI milik sendiri.</p>
+              <p class="links"><a class="go" href="https://chromewebstore.google.com/detail/contextreply-ai/aollmkfnhbgckindcobdahcaeljnkodo" target="_blank" rel="noopener"><span class="en" lang="en">Chrome Web Store</span><span class="id" lang="id">Chrome Web Store</span><span aria-hidden="true"> ↗</span></a><a class="go" href="https://contextreply-ai.netlify.app/" target="_blank" rel="noopener"><span class="en" lang="en">Visit site</span><span class="id" lang="id">Kunjungi situs</span><span aria-hidden="true"> ↗</span></a></p>
             </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer id="contact" class="border-t border-gray-800 bg-black/80 backdrop-blur pt-12 pb-6">
-        <div class="container mx-auto px-4 text-center">
-            <h2 class="text-3xl font-bold mb-2 brand-font">ALMI YUDIANTO</h2>
-            <p class="text-gray-500 mb-8">Creative Developer & Entrepreneur</p>
-            
-            <div class="flex flex-col md:flex-row justify-center items-center gap-6 mb-8 text-sm text-gray-400">
-                <div class="flex items-center gap-2">
-                    <i class="fa-solid fa-location-dot text-cyan-500"></i>
-                    <span>404, Indonesia</span>
-                </div>
-                <div class="flex items-center gap-2">
-                    <i class="fa-solid fa-phone text-cyan-500"></i>
-                    <span>+62 813-3984-0493</span>
-                </div>
-                <div class="flex items-center gap-2">
-                    <i class="fa-solid fa-envelope text-cyan-500"></i>
-                    <span>artgraphicapro@gmail.com</span> <!-- Placeholder email based on username -->
-                </div>
+          </article>
+          <article class="card ">
+            <img src="img/typelet.webp" alt="" width="1000" height="625" loading="lazy" decoding="async">
+            <div class="body">
+              <h4>Typelet</h4>
+              <p class="en" lang="en">Type a short code, press Space, and the full text appears. No account needed.</p><p class="id" lang="id">Ketik kode singkat, tekan Spasi, dan teks lengkapnya muncul. Tanpa akun.</p>
+              <p class="links"><a class="go" href="https://chromewebstore.google.com/detail/typelet-text-expander-sni/fpefkfgmgieeoamcdgphkfgdicjopmod" target="_blank" rel="noopener"><span class="en" lang="en">Chrome Web Store</span><span class="id" lang="id">Chrome Web Store</span><span aria-hidden="true"> ↗</span></a><a class="go" href="https://typelet.netlify.app/" target="_blank" rel="noopener"><span class="en" lang="en">Visit site</span><span class="id" lang="id">Kunjungi situs</span><span aria-hidden="true"> ↗</span></a></p>
             </div>
-
-            <div class="text-gray-600 text-sm">
-                &copy; <script>document.write(new Date().getFullYear())</script> Almi Yudianto (AzfarIbn). <span class="lang-en">All Rights Reserved.</span><span class="lang-id">Hak Cipta Dilindungi.</span>
+          </article>
+          <article class="card ">
+            <img src="img/fillkeep.webp" alt="" width="1000" height="625" loading="lazy" decoding="async">
+            <div class="body">
+              <h4>Fillkeep</h4>
+              <p class="en" lang="en">Save a web form once, then fill it again in one click. Answers stay on your computer.</p><p class="id" lang="id">Simpan formulir web sekali, lalu isi lagi dengan satu klik. Jawabannya tetap di komputer sendiri.</p>
+              <p class="note"><span class="en" lang="en">Website is live. Not on the Chrome Web Store yet.</span><span class="id" lang="id">Situsnya sudah tayang. Belum ada di Chrome Web Store.</span></p><p class="links"><a class="go" href="https://fillkeep.netlify.app/" target="_blank" rel="noopener"><span class="en" lang="en">Visit site</span><span class="id" lang="id">Kunjungi situs</span><span aria-hidden="true"> ↗</span></a></p>
             </div>
-        </div>
-    </footer>
+          </article>
+          <article class="card ">
+            <img src="img/saylet.webp" alt="" width="1000" height="625" loading="lazy" decoding="async">
+            <div class="body">
+              <h4>Saylet</h4>
+              <p class="en" lang="en">Speak and it types where your cursor is. Free voice typing, plus AI transcription with your own key.</p><p class="id" lang="id">Bicara, dan teksnya muncul di posisi kursor. Dikte gratis, ditambah transkripsi AI dengan kunci sendiri.</p>
+              <p class="note"><span class="en" lang="en">Website is live. Not on the Chrome Web Store yet.</span><span class="id" lang="id">Situsnya sudah tayang. Belum ada di Chrome Web Store.</span></p><p class="links"><a class="go" href="https://saylet.netlify.app/" target="_blank" rel="noopener"><span class="en" lang="en">Visit site</span><span class="id" lang="id">Kunjungi situs</span><span aria-hidden="true"> ↗</span></a></p>
+            </div>
+          </article>
+          </div>
+        </section>
 
-    <!-- Scripts -->
-    <script>
-        // --- 1. Mobile Menu Toggle ---
-        const menuToggle = document.getElementById('menu-toggle');
-        const navbarSticky = document.getElementById('navbar-sticky');
-        
-        menuToggle.addEventListener('click', () => {
-            navbarSticky.classList.toggle('hidden');
-        });
+        <section class="group" id="software" aria-labelledby="software-t">
+          <h3 id="software-t"><span class="en" lang="en">Software</span><span class="id" lang="id">Perangkat lunak</span></h3>
+          <div class="grid">
+          <article class="card ">
+            <img src="img/seamless-loop.webp" alt="" width="1000" height="625" loading="lazy" decoding="async">
+            <div class="body">
+              <h4>Seamless Loop Studio Pro</h4>
+              <p class="en" lang="en">A Windows app that turns a short clip into a seamless loop, exported at up to 10 hours for YouTube.</p><p class="id" lang="id">Aplikasi Windows yang mengubah klip pendek menjadi loop mulus, dengan ekspor hingga 10 jam untuk YouTube.</p>
+              <p class="links"><a class="go" href="https://graphicapro.gumroad.com/l/seamless-loop-studio-pro" target="_blank" rel="noopener"><span class="en" lang="en">See it on Gumroad</span><span class="id" lang="id">Lihat di Gumroad</span><span aria-hidden="true"> ↗</span></a></p>
+            </div>
+          </article>
+          <article class="card ">
+            <img src="img/fieldproof.webp" alt="" width="1000" height="625" loading="lazy" decoding="async">
+            <div class="body">
+              <h4>FieldProof</h4>
+              <p class="en" lang="en">Pulls structured data out of invoices and documents with AI, then has a person check each field before export.</p><p class="id" lang="id">Mengambil data terstruktur dari faktur dan dokumen dengan AI, lalu setiap kolom diperiksa manusia sebelum diekspor.</p>
+              <p class="note"><span class="en" lang="en">Not public yet.</span><span class="id" lang="id">Belum dibuka untuk umum.</span></p><p class="links"></p>
+            </div>
+          </article>
+          </div>
+        </section>
 
-        // --- 2. Language Switcher Logic ---
-        const langToggleBtn = document.getElementById('lang-toggle');
-        const bodyElement = document.body;
+        <section class="group" id="games" aria-labelledby="games-t">
+          <h3 id="games-t"><span class="en" lang="en">Games</span><span class="id" lang="id">Game</span></h3>
+          <article class="game">
+            <img src="img/floor-zero.webp" width="1440" height="810" loading="lazy" decoding="async" alt="Floor Zero cover art: a suited figure, a mannequin and an armoured monster in a red-lit elevator" data-id="Sampul Floor Zero: sosok berjas, manekin, dan monster berzirah di dalam lift bercahaya merah">
+            <div class="body">
+              <h4>Floor Zero</h4>
+              <p class="en" lang="en">A co-op horror game on Roblox for one to four players. Ride the elevator down, collect loot to meet the quota, and get out before one of three monsters finds you.</p><p class="id" lang="id">Game horor co-op di Roblox untuk satu sampai empat pemain. Turun dengan lift, kumpulkan barang sampai kuota terpenuhi, lalu keluar sebelum salah satu dari tiga monster menemukanmu.</p>
+              <p class="note"><span class="en" lang="en">Coming soon to Roblox.</span><span class="id" lang="id">Segera hadir di Roblox.</span></p>
+            </div>
+          </article>
+        </section>
 
-        // Cek apakah user sebelumnya sudah memilih bahasa (disimpan di Local Storage browser)
-        let currentLang = localStorage.getItem('preferredLang') || 'en'; // Default English
+        <section class="group" id="websites" aria-labelledby="websites-t">
+          <h3 id="websites-t"><span class="en" lang="en">Websites</span><span class="id" lang="id">Situs web</span></h3>
+          <div class="grid">
+          <article class="card s">
+            <img src="img/digital-invitation.webp" alt="" width="1000" height="625" loading="lazy" decoding="async">
+            <div class="body">
+              <h4>Digital Invitation</h4>
+              <p class="en" lang="en">A wedding invitation that greets each guest by name.</p><p class="id" lang="id">Undangan pernikahan yang menyapa tamu dengan namanya.</p>
+              <p class="links"><a class="go" href="https://invitation-nikah.netlify.app/" target="_blank" rel="noopener"><span class="en" lang="en">Visit site</span><span class="id" lang="id">Kunjungi situs</span><span aria-hidden="true"> ↗</span></a></p>
+            </div>
+          </article>
+          <article class="card s">
+            <img src="img/undangan-resepsi.webp" alt="" width="1000" height="625" loading="lazy" decoding="async">
+            <div class="body">
+              <h4>Undangan Resepsi</h4>
+              <p class="en" lang="en">An Islamic wedding reception invitation.</p><p class="id" lang="id">Undangan resepsi pernikahan bernuansa Islami.</p>
+              <p class="links"><a class="go" href="https://undangan-resepsi.netlify.app/" target="_blank" rel="noopener"><span class="en" lang="en">Visit site</span><span class="id" lang="id">Kunjungi situs</span><span aria-hidden="true"> ↗</span></a></p>
+            </div>
+          </article>
+          <article class="card s">
+            <img src="img/najla-nails.webp" alt="" width="1000" height="625" loading="lazy" decoding="async">
+            <div class="body">
+              <h4>Najla Nails Art</h4>
+              <p class="en" lang="en">A nail studio site with services, prices and booking.</p><p class="id" lang="id">Situs studio kuku dengan layanan, harga, dan pemesanan.</p>
+              <p class="links"><a class="go" href="https://najlanailsart.netlify.app/" target="_blank" rel="noopener"><span class="en" lang="en">Visit site</span><span class="id" lang="id">Kunjungi situs</span><span aria-hidden="true"> ↗</span></a></p>
+            </div>
+          </article>
+          </div>
+        </section>
+    </div>
+  </div>
 
-        // Jika preferensi sebelumnya adalah Indonesia, aktifkan class 'id-active'
-        if (currentLang === 'id') {
-            bodyElement.classList.add('id-active');
-            document.documentElement.lang = 'id'; // Ubah atribut lang di tag html
-        }
+  <section class="studio" id="graphica" aria-labelledby="graphica-t">
+    <div class="wrap">
+      <img src="img/office-desk.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Graphica Pro work desk" data-id="Meja kerja Graphica Pro">
+      <div>
+        <h2 id="graphica-t">Graphica Pro</h2>
+        <p class="en" lang="en">My creative studio. It sells graphic assets and software, publishes design tutorials, and takes on creative work for clients.</p><p class="id" lang="id">Studio kreatif saya. Menjual aset grafis dan perangkat lunak, membuat tutorial desain, serta menerima pekerjaan kreatif dari klien.</p>
+        <ul class="list"><li><a href="https://graphicapro.gumroad.com/" target="_blank" rel="noopener"><span>Gumroad</span><span aria-hidden="true">↗</span></a></li><li><a href="https://www.youtube.com/@GraphicaProID" target="_blank" rel="noopener"><span>YouTube</span><span aria-hidden="true">↗</span></a></li><li><a href="https://id.pinterest.com/graphicaprostudio/" target="_blank" rel="noopener"><span>Pinterest</span><span aria-hidden="true">↗</span></a></li><li><a href="https://www.instagram.com/graphicapro.store" target="_blank" rel="noopener"><span>Instagram</span><span aria-hidden="true">↗</span></a></li><li><a href="https://www.facebook.com/graphicapro" target="_blank" rel="noopener"><span>Facebook</span><span aria-hidden="true">↗</span></a></li></ul>
+      </div>
+    </div>
+  </section>
 
-        // Event listener saat tombol switch diklik
-        langToggleBtn.addEventListener('click', () => {
-            // Toggle class 'id-active' di body
-            bodyElement.classList.toggle('id-active');
-            
-            // Tentukan bahasa aktif berdasarkan ada/tidaknya class 'id-active'
-            if (bodyElement.classList.contains('id-active')) {
-                currentLang = 'id';
-                document.documentElement.lang = 'id';
-            } else {
-                currentLang = 'en';
-                document.documentElement.lang = 'en';
-            }
-            
-            // Simpan preferensi bahasa user ke Local Storage agar diingat browser
-            localStorage.setItem('preferredLang', currentLang);
-        });
+  <section class="wrap links3" id="links" aria-labelledby="links-t">
+    <h2 id="links-t"><span class="en" lang="en">Writing, music and social</span><span class="id" lang="id">Tulisan, musik, dan media sosial</span></h2>
+    <div class="cols">
+      <div>
+        <h3><span class="en" lang="en">My work elsewhere</span><span class="id" lang="id">Karya saya di tempat lain</span></h3>
+        <ul class="list"><li><a href="https://github.com/azfaribn" target="_blank" rel="noopener"><span>GitHub</span><span aria-hidden="true">↗</span></a></li><li><a href="https://amazon.com/author/azfaribn" target="_blank" rel="noopener"><span><span class="en" lang="en">Books on Amazon</span><span class="id" lang="id">Buku di Amazon</span></span><span aria-hidden="true">↗</span></a></li><li><a href="https://www.wattpad.com/user/AzfarIbn" target="_blank" rel="noopener"><span><span class="en" lang="en">Stories on Wattpad</span><span class="id" lang="id">Cerita di Wattpad</span></span><span aria-hidden="true">↗</span></a></li><li><a href="https://azfarnote.blogspot.com/" target="_blank" rel="noopener"><span>Blog</span><span aria-hidden="true">↗</span></a></li><li><a href="https://azfaribn.tumblr.com/" target="_blank" rel="noopener"><span>Tumblr</span><span aria-hidden="true">↗</span></a></li><li><a href="https://azfaribn-shop.fourthwall.com/" target="_blank" rel="noopener"><span><span class="en" lang="en">Merchandise</span><span class="id" lang="id">Merchandise</span></span><span aria-hidden="true">↗</span></a></li></ul>
+      </div>
+      <div>
+        <h3><span class="en" lang="en">Social media</span><span class="id" lang="id">Media sosial</span></h3>
+        <ul class="list"><li><a href="https://instagram.com/azfaribn" target="_blank" rel="noopener"><span>Instagram</span><span aria-hidden="true">↗</span></a></li><li><a href="https://x.com/azfaribn_" target="_blank" rel="noopener"><span>X</span><span aria-hidden="true">↗</span></a></li><li><a href="https://facebook.com/azfaribn" target="_blank" rel="noopener"><span>Facebook</span><span aria-hidden="true">↗</span></a></li><li><a href="https://threads.com/@azfaribn" target="_blank" rel="noopener"><span>Threads</span><span aria-hidden="true">↗</span></a></li><li><a href="https://youtube.com/azfaribn" target="_blank" rel="noopener"><span>YouTube</span><span aria-hidden="true">↗</span></a></li><li><a href="https://twitch.tv/azfaribn" target="_blank" rel="noopener"><span>Twitch</span><span aria-hidden="true">↗</span></a></li></ul>
+      </div>
+      <div class="music">
+        <h3><span class="en" lang="en">Listen on Spotify</span><span class="id" lang="id">Dengarkan di Spotify</span></h3>
+        <iframe title="AzfarIbn on Spotify" data-id="AzfarIbn di Spotify" src="https://open.spotify.com/embed/artist/1R0XXJGTonAhUz0thaiEdn?utm_source=generator" height="352" allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
 
+<footer class="foot" id="contact">
+  <div class="wrap">
+    <div>
+      <h2><span class="en" lang="en">Have a project in mind?</span><span class="id" lang="id">Punya proyek yang ingin dibuat?</span></h2>
+      <p class="en" lang="en">Email me or call. I am available for hire.</p><p class="id" lang="id">Kirim email atau telepon. Saya terbuka untuk kerja sama.</p>
+      <div class="cta">
+        <a class="btn main" href="mailto:artgraphicapro@gmail.com">artgraphicapro@gmail.com</a>
+        <a class="btn" href="tel:+6281339840493">+62 813-3984-0493</a>
+      </div>
+    </div>
+    <div>
+      <h3><span class="en" lang="en">Support my work</span><span class="id" lang="id">Dukung karya saya</span></h3>
+      <ul class="list"><li><a href="https://saweria.co/azfaribn" target="_blank" rel="noopener"><span>Saweria</span><span aria-hidden="true">↗</span></a></li><li><a href="https://ko-fi.com/azfaribn" target="_blank" rel="noopener"><span>Ko-fi</span><span aria-hidden="true">↗</span></a></li><li><a href="https://www.paypal.me/aldianfs" target="_blank" rel="noopener"><span>PayPal</span><span aria-hidden="true">↗</span></a></li><li><a href="https://www.patreon.com/azfaribn" target="_blank" rel="noopener"><span>Patreon</span><span aria-hidden="true">↗</span></a></li></ul>
+    </div>
+    <p class="fine">© <span id="year">2026</span> Almi Yudianto (AzfarIbn). Bogor, Indonesia.</p>
+  </div>
+</footer>
+<script>
+(function () {
+  var root = document.documentElement;
+  root.classList.add('js');
+  document.getElementById('year').textContent = new Date().getFullYear();
 
-        // --- 3. Three.js 3D Background (Starfield Effect) ---
-        const initThreeJS = () => {
-            const container = document.getElementById('canvas-container');
-            // Cek jika container ada sebelum lanjut (untuk menghindari error)
-            if (!container) return;
+  // Bahasa
+  // Teks di dalam atribut (deskripsi gambar, nama daftar) juga ikut berganti.
+  var labels = [].map.call(document.querySelectorAll('[data-id]'), function (el) {
+    var name = el.tagName === 'IMG' ? 'alt' : el.tagName === 'IFRAME' ? 'title' : 'aria-label';
+    return { el: el, name: name, en: el.getAttribute(name), id: el.dataset.id };
+  });
+  function setLabels() { labels.forEach(function (l) { l.el.setAttribute(l.name, l[root.lang]); }); }
+  setLabels();
+  document.getElementById('lang').addEventListener('click', function () {
+    root.lang = root.lang === 'id' ? 'en' : 'id';
+    setLabels();
+    try { localStorage.setItem('preferredLang', root.lang); } catch (e) {}
+  });
 
-            const scene = new THREE.Scene();
-            
-            // Camera
-            const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
-            camera.position.z = 5;
+  // Menu ponsel
+  var burger = document.getElementById('burger'), menu = document.getElementById('menu');
+  function setMenu(open) {
+    menu.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', String(open));
+  }
+  burger.addEventListener('click', function () { setMenu(!menu.classList.contains('open')); });
+  menu.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('click', function (e) { if (!e.target.closest('.top')) setMenu(false); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && menu.classList.contains('open')) { setMenu(false); burger.focus(); }
+  });
 
-            // Renderer
-            const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
-            renderer.setSize(window.innerWidth, window.innerHeight);
-            renderer.setPixelRatio(window.devicePixelRatio);
-            container.appendChild(renderer.domElement);
+  // Langit bintang di bagian pembuka. Berhenti saat tidak terlihat atau jika pengguna memilih gerakan minimal.
+  var canvas = document.getElementById('stars'), ctx = canvas.getContext('2d');
+  if (!ctx) return;
+  var calm = matchMedia('(prefers-reduced-motion: reduce)');
+  var stars = [], w = 0, h = 0, seen = true, frame = 0, last = 0;
+  var aim = { x: 0, y: 0 }, eye = { x: 0, y: 0 };
 
-            // Particles Geometry
-            const particlesGeometry = new THREE.BufferGeometry();
-            const particlesCount = 2000; // Jumlah bintang
-            const posArray = new Float32Array(particlesCount * 3);
-
-            for(let i = 0; i < particlesCount * 3; i++) {
-                // Menyebar partikel di area yang luas
-                posArray[i] = (Math.random() - 0.5) * 15; 
-            }
-
-            particlesGeometry.setAttribute('position', new THREE.BufferAttribute(posArray, 3));
-
-            // Particles Material
-            const material = new THREE.PointsMaterial({
-                size: 0.02,
-                color: 0x06b6d4, // Warna Cyan
-                transparent: true,
-                opacity: 0.8,
-            });
-
-            // Mesh
-            const particlesMesh = new THREE.Points(particlesGeometry, material);
-            scene.add(particlesMesh);
-
-            // Mouse Interaction Variables
-            let mouseX = 0;
-            let mouseY = 0;
-            let targetX = 0;
-            let targetY = 0;
-
-            const windowHalfX = window.innerWidth / 2;
-            const windowHalfY = window.innerHeight / 2;
-
-            document.addEventListener('mousemove', (event) => {
-                mouseX = (event.clientX - windowHalfX);
-                mouseY = (event.clientY - windowHalfY);
-            });
-
-            // Handle Resize
-            window.addEventListener('resize', () => {
-                camera.aspect = window.innerWidth / window.innerHeight;
-                camera.updateProjectionMatrix();
-                renderer.setSize(window.innerWidth, window.innerHeight);
-            });
-
-            // Animation Loop
-            const clock = new THREE.Clock();
-
-            const animate = () => {
-                targetX = mouseX * 0.001;
-                targetY = mouseY * 0.001;
-
-                const elapsedTime = clock.getElapsedTime();
-
-                // Rotasi otomatis pelan
-                particlesMesh.rotation.y = elapsedTime * 0.05;
-                particlesMesh.rotation.x = elapsedTime * 0.02;
-
-                // Interaksi Mouse (membuat partikel sedikit mengikuti mouse dengan smooth)
-                particlesMesh.rotation.y += 0.05 * (targetX - particlesMesh.rotation.y);
-                particlesMesh.rotation.x += 0.05 * (targetY - particlesMesh.rotation.x);
-
-                renderer.render(scene, camera);
-                requestAnimationFrame(animate);
-            };
-
-            animate();
-        };
-
-        // Initialize 3D Scene
-        // Bungkus dalam DOMContentLoaded agar aman
-        document.addEventListener('DOMContentLoaded', initThreeJS);
-
-        // --- 4. Smooth Anchor Scrolling for Safari/Old browsers fallback ---
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const targetId = this.getAttribute('href');
-                const targetElement = document.querySelector(targetId);
-                
-                if (targetElement) {
-                    targetElement.scrollIntoView({
-                        behavior: 'smooth'
-                    });
-                    
-                    // Tutup mobile menu jika sedang terbuka setelah klik link
-                    if (!navbarSticky.classList.contains('hidden')) {
-                        navbarSticky.classList.add('hidden');
-                    }
-                }
-            });
-        });
-    </script>
+  function resize() {
+    var ratio = Math.min(devicePixelRatio || 1, 2), box = canvas.getBoundingClientRect();
+    if (!box.width) return;
+    w = box.width; h = box.height;
+    canvas.width = Math.round(w * ratio); canvas.height = Math.round(h * ratio);
+    ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+    var count = Math.min(320, Math.round(w * h / 3200));
+    while (stars.length < count) stars.push({ x: Math.random(), y: Math.random(), z: .25 + Math.random() * .75 });
+    stars.length = count;
+    draw();
+  }
+  function draw() {
+    ctx.clearRect(0, 0, w, h);
+    ctx.fillStyle = '#5ad4e3';
+    stars.forEach(function (s) {
+      var x = ((s.x * w + eye.x * s.z) % w + w) % w, y = ((s.y * h + eye.y * s.z) % h + h) % h;
+      ctx.globalAlpha = s.z * .75;
+      ctx.beginPath(); ctx.arc(x, y, s.z * 1.5, 0, 6.2832); ctx.fill();
+    });
+  }
+  function tick(now) {
+    var dt = Math.min(now - last, 50) / 1000; last = now;
+    stars.forEach(function (s) { s.x = (s.x + dt * s.z * .006) % 1; });
+    eye.x += (aim.x - eye.x) * .04; eye.y += (aim.y - eye.y) * .04;
+    draw();
+    frame = requestAnimationFrame(tick);
+  }
+  function sync() {
+    var run = seen && !document.hidden && !calm.matches;
+    if (run && !frame) { last = performance.now(); frame = requestAnimationFrame(tick); }
+    if (!run && frame) { cancelAnimationFrame(frame); frame = 0; }
+  }
+  addEventListener('pointermove', function (e) {
+    aim.x = (e.clientX / innerWidth - .5) * -40; aim.y = (e.clientY / innerHeight - .5) * -28;
+  }, { passive: true });
+  if ('ResizeObserver' in window) new ResizeObserver(resize).observe(canvas); else addEventListener('resize', resize);
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { seen = e[0].isIntersecting; sync(); }).observe(canvas);
+  if (calm.addEventListener) calm.addEventListener('change', sync);
+  document.addEventListener('visibilitychange', sync);
+  resize(); sync();
+})();
+</script>
 </body>
 </html>
-
-
-
-

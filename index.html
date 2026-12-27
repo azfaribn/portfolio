@@ -119,14 +119,21 @@ html[lang="en"] .id, html[lang="id"] .en { display: none; }
 .studio .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 5vw, 72px); align-items: center; padding-block: clamp(48px, 6vw, 80px); }
 .studio img { width: 100%; border-radius: 10px; }
 .studio p { margin-block: 16px 20px; color: var(--soft); }
-.list li { border-bottom: 1px solid var(--line); }
-.list a { display: flex; align-items: center; justify-content: space-between; min-height: 46px; text-decoration: none; transition: color .18s; }
-.list a:hover { color: var(--accent); }
+.chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.chips a { display: flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 18px; border: 1px solid #3a4854; border-radius: 6px; font-weight: 600; text-decoration: none; transition: color .18s, background-color .18s, border-color .18s; }
+.chips a span + span[aria-hidden] { color: var(--accent); }
+.chips a:hover { background: #1b252e; border-color: var(--accent); }
 
 .links3 { padding-block: clamp(64px, 8vw, 104px); }
-.cols { display: grid; grid-template-columns: 1fr 1fr 1.4fr; gap: 40px clamp(32px, 4vw, 56px); margin-top: 36px; }
-.cols h3, .foot h3 { padding-bottom: 12px; font-size: 1.125rem; }
-.cols iframe { width: 100%; border: 0; border-radius: 12px; }
+.mix { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 36px; }
+.music iframe { width: 100%; border: 0; border-radius: 12px; }
+.tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.tiles li { display: grid; }
+.tiles a { display: flex; flex-direction: column; justify-content: end; gap: 4px; padding: 20px 22px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; color: var(--soft); text-decoration: none; transition: background-color .18s, border-color .18s; }
+.tiles a:hover { background: #1b252e; border-color: var(--accent); }
+.tiles strong { color: var(--text); font-size: 1.5rem; font-stretch: 118%; line-height: 1.2; }
+.links3 h3 { margin-top: 40px; }
+.links3 h3, .foot h3 { padding-bottom: 14px; font-size: 1.125rem; }
 
 .foot { border-top: 1px solid var(--line); }
 .foot .wrap { display: grid; grid-template-columns: 3fr 2fr; gap: 48px clamp(32px, 6vw, 96px); padding-block: clamp(56px, 7vw, 88px) 32px; }
@@ -136,8 +143,8 @@ html[lang="en"] .id, html[lang="id"] .en { display: none; }
 @media (max-width: 900px) {
   .flag .wrap, .studio .wrap, .game, .foot .wrap { grid-template-columns: minmax(0, 1fr); }
   .card, .card.s { grid-column: span 3; }
-  .cols { grid-template-columns: 1fr 1fr; }
-  .music { grid-column: 1 / -1; }
+  .mix { grid-template-columns: minmax(0, 1fr); }
+  .tiles a { min-height: 128px; }
   .game .body { padding: 24px; }
 }
 @media (max-width: 760px) {
@@ -151,7 +158,9 @@ html[lang="en"] .id, html[lang="id"] .en { display: none; }
 @media (max-width: 600px) {
   .grid { gap: 20px; }
   .card, .card.s { grid-column: 1 / -1; }
-  .cols { grid-template-columns: minmax(0, 1fr); }
+  .tiles { gap: 12px; }
+  .tiles a { padding: 16px; }
+  .tiles strong { font-size: 1.25rem; }
   .show { padding: 0 0 28px 24px; }
   .cta .btn { flex: 1 1 100%; }
 }
@@ -329,7 +338,7 @@ html[lang="en"] .id, html[lang="id"] .en { display: none; }
             <div class="body">
               <h4>Floor Zero</h4>
               <p class="en" lang="en">A co-op horror game on Roblox for one to four players. Ride the elevator down, collect loot to meet the quota, and get out before one of three monsters finds you.</p><p class="id" lang="id">Game horor co-op di Roblox untuk satu sampai empat pemain. Turun dengan lift, kumpulkan barang sampai kuota terpenuhi, lalu keluar sebelum salah satu dari tiga monster menemukanmu.</p>
-              <p class="note"><span class="en" lang="en">Coming soon to Roblox.</span><span class="id" lang="id">Segera hadir di Roblox.</span></p>
+              <p><a class="btn main" href="https://www.roblox.com/games/112228256012460/Floor-Zero" target="_blank" rel="noopener"><span class="en" lang="en">Play on Roblox</span><span class="id" lang="id">Main di Roblox</span><span aria-hidden="true"> ↗</span></a></p>
             </div>
           </article>
         </section>
@@ -372,27 +381,21 @@ html[lang="en"] .id, html[lang="id"] .en { display: none; }
       <div>
         <h2 id="graphica-t">Graphica Pro</h2>
         <p class="en" lang="en">My creative studio. It sells graphic assets and software, publishes design tutorials, and takes on creative work for clients.</p><p class="id" lang="id">Studio kreatif saya. Menjual aset grafis dan perangkat lunak, membuat tutorial desain, serta menerima pekerjaan kreatif dari klien.</p>
-        <ul class="list"><li><a href="https://graphicapro.gumroad.com/" target="_blank" rel="noopener"><span>Gumroad</span><span aria-hidden="true">↗</span></a></li><li><a href="https://www.youtube.com/@GraphicaProID" target="_blank" rel="noopener"><span>YouTube</span><span aria-hidden="true">↗</span></a></li><li><a href="https://id.pinterest.com/graphicaprostudio/" target="_blank" rel="noopener"><span>Pinterest</span><span aria-hidden="true">↗</span></a></li><li><a href="https://www.instagram.com/graphicapro.store" target="_blank" rel="noopener"><span>Instagram</span><span aria-hidden="true">↗</span></a></li><li><a href="https://www.facebook.com/graphicapro" target="_blank" rel="noopener"><span>Facebook</span><span aria-hidden="true">↗</span></a></li></ul>
+        <ul class="chips"><li><a href="https://graphicapro.gumroad.com/" target="_blank" rel="noopener"><span>Gumroad</span><span aria-hidden="true">↗</span></a></li><li><a href="https://www.youtube.com/@GraphicaProID" target="_blank" rel="noopener"><span>YouTube</span><span aria-hidden="true">↗</span></a></li><li><a href="https://id.pinterest.com/graphicaprostudio/" target="_blank" rel="noopener"><span>Pinterest</span><span aria-hidden="true">↗</span></a></li><li><a href="https://www.instagram.com/graphicapro.store" target="_blank" rel="noopener"><span>Instagram</span><span aria-hidden="true">↗</span></a></li><li><a href="https://www.facebook.com/graphicapro" target="_blank" rel="noopener"><span>Facebook</span><span aria-hidden="true">↗</span></a></li></ul>
       </div>
     </div>
   </section>
 
   <section class="wrap links3" id="links" aria-labelledby="links-t">
     <h2 id="links-t"><span class="en" lang="en">Writing, music and social</span><span class="id" lang="id">Tulisan, musik, dan media sosial</span></h2>
-    <div class="cols">
-      <div>
-        <h3><span class="en" lang="en">My work elsewhere</span><span class="id" lang="id">Karya saya di tempat lain</span></h3>
-        <ul class="list"><li><a href="https://github.com/azfaribn" target="_blank" rel="noopener"><span>GitHub</span><span aria-hidden="true">↗</span></a></li><li><a href="https://amazon.com/author/azfaribn" target="_blank" rel="noopener"><span><span class="en" lang="en">Books on Amazon</span><span class="id" lang="id">Buku di Amazon</span></span><span aria-hidden="true">↗</span></a></li><li><a href="https://www.wattpad.com/user/AzfarIbn" target="_blank" rel="noopener"><span><span class="en" lang="en">Stories on Wattpad</span><span class="id" lang="id">Cerita di Wattpad</span></span><span aria-hidden="true">↗</span></a></li><li><a href="https://azfarnote.blogspot.com/" target="_blank" rel="noopener"><span>Blog</span><span aria-hidden="true">↗</span></a></li><li><a href="https://azfaribn.tumblr.com/" target="_blank" rel="noopener"><span>Tumblr</span><span aria-hidden="true">↗</span></a></li><li><a href="https://azfaribn-shop.fourthwall.com/" target="_blank" rel="noopener"><span><span class="en" lang="en">Merchandise</span><span class="id" lang="id">Merchandise</span></span><span aria-hidden="true">↗</span></a></li></ul>
-      </div>
-      <div>
-        <h3><span class="en" lang="en">Social media</span><span class="id" lang="id">Media sosial</span></h3>
-        <ul class="list"><li><a href="https://instagram.com/azfaribn" target="_blank" rel="noopener"><span>Instagram</span><span aria-hidden="true">↗</span></a></li><li><a href="https://x.com/azfaribn_" target="_blank" rel="noopener"><span>X</span><span aria-hidden="true">↗</span></a></li><li><a href="https://facebook.com/azfaribn" target="_blank" rel="noopener"><span>Facebook</span><span aria-hidden="true">↗</span></a></li><li><a href="https://threads.com/@azfaribn" target="_blank" rel="noopener"><span>Threads</span><span aria-hidden="true">↗</span></a></li><li><a href="https://youtube.com/azfaribn" target="_blank" rel="noopener"><span>YouTube</span><span aria-hidden="true">↗</span></a></li><li><a href="https://twitch.tv/azfaribn" target="_blank" rel="noopener"><span>Twitch</span><span aria-hidden="true">↗</span></a></li></ul>
-      </div>
+    <div class="mix">
       <div class="music">
-        <h3><span class="en" lang="en">Listen on Spotify</span><span class="id" lang="id">Dengarkan di Spotify</span></h3>
-        <iframe title="AzfarIbn on Spotify" data-id="AzfarIbn di Spotify" src="https://open.spotify.com/embed/artist/1R0XXJGTonAhUz0thaiEdn?utm_source=generator" height="352" allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <iframe title="AzfarIbn on Spotify" data-id="AzfarIbn di Spotify" src="https://open.spotify.com/embed/artist/1R0XXJGTonAhUz0thaiEdn?utm_source=generator&amp;theme=0" height="352" allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
       </div>
+      <ul class="tiles"><li><a href="https://amazon.com/author/azfaribn" target="_blank" rel="noopener"><strong>Amazon</strong><span class="en" lang="en">My published books</span><span class="id" lang="id">Buku-buku yang saya terbitkan</span></a></li><li><a href="https://www.wattpad.com/user/AzfarIbn" target="_blank" rel="noopener"><strong>Wattpad</strong><span class="en" lang="en">Stories you can read online</span><span class="id" lang="id">Cerita yang bisa dibaca online</span></a></li><li><a href="https://azfarnote.blogspot.com/" target="_blank" rel="noopener"><strong>Blog</strong><span class="en" lang="en">Notes and articles</span><span class="id" lang="id">Catatan dan artikel</span></a></li><li><a href="https://azfaribn-shop.fourthwall.com/" target="_blank" rel="noopener"><strong><span class="en" lang="en">Shop</span><span class="id" lang="id">Toko</span></strong><span class="en" lang="en">AzfarIbn merchandise</span><span class="id" lang="id">Merchandise AzfarIbn</span></a></li></ul>
     </div>
+    <h3><span class="en" lang="en">Follow me</span><span class="id" lang="id">Ikuti saya</span></h3>
+    <ul class="chips"><li><a href="https://github.com/azfaribn" target="_blank" rel="noopener"><span>GitHub</span><span aria-hidden="true">↗</span></a></li><li><a href="https://instagram.com/azfaribn" target="_blank" rel="noopener"><span>Instagram</span><span aria-hidden="true">↗</span></a></li><li><a href="https://youtube.com/azfaribn" target="_blank" rel="noopener"><span>YouTube</span><span aria-hidden="true">↗</span></a></li><li><a href="https://x.com/azfaribn_" target="_blank" rel="noopener"><span>X</span><span aria-hidden="true">↗</span></a></li><li><a href="https://threads.com/@azfaribn" target="_blank" rel="noopener"><span>Threads</span><span aria-hidden="true">↗</span></a></li><li><a href="https://facebook.com/azfaribn" target="_blank" rel="noopener"><span>Facebook</span><span aria-hidden="true">↗</span></a></li><li><a href="https://twitch.tv/azfaribn" target="_blank" rel="noopener"><span>Twitch</span><span aria-hidden="true">↗</span></a></li><li><a href="https://azfaribn.tumblr.com/" target="_blank" rel="noopener"><span>Tumblr</span><span aria-hidden="true">↗</span></a></li></ul>
   </section>
 </main>
 
@@ -408,7 +411,7 @@ html[lang="en"] .id, html[lang="id"] .en { display: none; }
     </div>
     <div>
       <h3><span class="en" lang="en">Support my work</span><span class="id" lang="id">Dukung karya saya</span></h3>
-      <ul class="list"><li><a href="https://saweria.co/azfaribn" target="_blank" rel="noopener"><span>Saweria</span><span aria-hidden="true">↗</span></a></li><li><a href="https://ko-fi.com/azfaribn" target="_blank" rel="noopener"><span>Ko-fi</span><span aria-hidden="true">↗</span></a></li><li><a href="https://www.paypal.me/aldianfs" target="_blank" rel="noopener"><span>PayPal</span><span aria-hidden="true">↗</span></a></li><li><a href="https://www.patreon.com/azfaribn" target="_blank" rel="noopener"><span>Patreon</span><span aria-hidden="true">↗</span></a></li></ul>
+      <ul class="chips"><li><a href="https://saweria.co/azfaribn" target="_blank" rel="noopener"><span>Saweria</span><span aria-hidden="true">↗</span></a></li><li><a href="https://ko-fi.com/azfaribn" target="_blank" rel="noopener"><span>Ko-fi</span><span aria-hidden="true">↗</span></a></li><li><a href="https://www.paypal.me/aldianfs" target="_blank" rel="noopener"><span>PayPal</span><span aria-hidden="true">↗</span></a></li><li><a href="https://www.patreon.com/azfaribn" target="_blank" rel="noopener"><span>Patreon</span><span aria-hidden="true">↗</span></a></li></ul>
     </div>
     <p class="fine">© <span id="year">2026</span> Almi Yudianto (AzfarIbn). Bogor, Indonesia.</p>
   </div>
